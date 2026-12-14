@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Контакты — Зенит</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/zenit-emblem.svg" alt="Эмблема футбольного клуба «Зенит»"><span>СИНИЕ-БЕЛО-ГОЛУБЫЕ<small>Фан-сайт ФК «Зенит»</small></span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="Главная навигация">
+    <a href="index.html">Главная</a><a href="about.html">О клубе</a><a href="catalog.html">Символы клуба</a><a href="gallery.html">Галерея</a><a href="contacts.html">Контакты</a>
+  </nav>
+  <button class="theme-toggle" type="button" aria-label="Переключить тему">☾</button>
+</header>
+<main class="wrap page-main"><section class="page-hero"><p class="eyebrow">БУДЕМ НА СВЯЗИ</p><h1>Контакты и обратная связь</h1><p>Оставьте сообщение, поделитесь идеей или расскажите, что для вас значит «Зенит».</p></section>
+<div class="contact-layout"><section class="content-card"><h2>Написать нам</h2><p class="muted">Поля, отмеченные звёздочкой, обязательны. Форма демонстрационная: данные не отправляются на сервер.</p>
+<form id="contactForm" novalidate>
+<fieldset><legend>Ваши данные</legend>
+<div class="form-grid"><label>Имя *<input type="text" name="name" placeholder="Как к вам обращаться" required minlength="2"></label>
+<label>Email *<input type="email" name="email" placeholder="name@example.com" required></label>
+<label>Телефон *<input type="tel" name="phone" placeholder="+7 900 000-00-00" pattern="^[+0-9()\-\s]{7,20}$" required></label>
+<label>Удобная дата<input type="date" name="date"></label>
+<label>Любимый цвет<input type="color" name="color" value="#168bd0"></label>
+<label>Оценка сайта: <output id="rangeValue">7</output>/10<input type="range" name="rating" min="1" max="10" value="7" id="ratingRange"></label>
+<label class="full">Тема обращения *<select name="topic" required><option value="">Выберите тему</option><option>Вопрос о сайте</option><option>Предложение</option><option>Отзыв болельщика</option><option>Другое</option></select></label>
+<label class="full">Сообщение *<textarea name="message" rows="5" placeholder="Напишите ваше сообщение..." required minlength="10"></textarea></label>
+<label class="full">Прикрепить файл<input type="file" name="attachment" accept=".jpg,.jpeg,.png,.pdf"></label>
+</div></fieldset>
+<fieldset><legend>Дополнительно</legend><div class="choice-row"><label><input type="radio" name="fan" value="давно" required> Болельщик давно</label><label><input type="radio" name="fan" value="недавно"> Болельщик недавно</label></div><label class="check-label"><input type="checkbox" name="agree" required> Согласен(на) с обработкой данных для демонстрации формы *</label></fieldset>
+<div class="form-actions"><button class="button" type="submit">Отправить сообщение</button><button class="small-button" type="reset">Очистить</button></div><p id="formMessage" class="form-message" aria-live="polite"></p><ul id="formErrors" class="form-errors" aria-live="polite"></ul>
+</form></section>
+<aside class="side-card contact-aside"><h2>Контактная информация</h2><p><strong>Email</strong><br><a href="mailto:fan@example.com">fan@example.com</a></p><p><strong>Телефон</strong><br><a href="tel:+78120000000">+7 (812) 000-00-00</a></p><p><strong>Город</strong><br>Санкт-Петербург</p><hr><h3>Важно</h3><p>Это учебный фан-сайт, не официальный канал связи футбольного клуба.</p></aside></div></main>
+<footer class="site-footer"><div><strong>СИНИЕ-БЕЛО-ГОЛУБЫЕ</strong><p>Независимый учебный фан-сайт. Не является официальным ресурсом ФК «Зенит».</p></div><div class="footer-links"><a href="contacts.html">Обратная связь</a><a href="mailto:fan@example.com">fan@example.com</a><a href="tel:+78120000000">+7 (812) 000-00-00</a></div><small>© 2026 Учебный проект</small></footer>
+<script src="script.js"></script></body></html>
